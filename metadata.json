@@ -1,0 +1,6 @@
+{
+  "name": "Bladi Authority Dashboard",
+  "description": "Operations dashboard and admin back-office for Algerian municipal authorities to triage, resolve, and track citizen civic reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

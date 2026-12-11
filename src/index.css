@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --bladi-forest: #0F2A22;
+  --bladi-forest-hover: #163B30;
+  --bladi-emerald: #17734A;
+  --bladi-emerald-hover: #125C3B;
+  --bladi-canvas: #F6F4EE;
+  --bladi-surface: #FFFFFF;
+  --bladi-surface-muted: #EFECE3;
+  --bladi-border: #E2DDD1;
+  --bladi-ink: #111C18;
+  --bladi-muted: #5B6661;
+}
+
+@layer base {
+  html {
+    font-family: 'Rubik', system-ui, -apple-system, sans-serif;
+    background-color: var(--bladi-canvas);
+    color: var(--bladi-ink);
+  }
+
+  .font-mono-tabular {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Leaflet map container polish */
+.leaflet-container {
+  font-family: 'Rubik', system-ui, -apple-system, sans-serif;
+  z-index: 1;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 8px;
+  border: 1px solid #E2DDD1;
+  box-shadow: 0 4px 16px rgba(15, 42, 34, 0.08);
+}
